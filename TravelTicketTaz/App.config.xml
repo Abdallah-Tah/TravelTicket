@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <connectionStrings>
+    <add name="DefaultConnection" 
+         connectionString="Data Source=10.1.1.140;Initial Catalog=TRAVEL_TICKET_DEV;Integrated Security=true;TrustServerCertificate=true;MultipleActiveResultSets=true" />
+  </connectionStrings>
+  
+  <startup>
+    <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.8" />
+  </startup>
+</configuration>
